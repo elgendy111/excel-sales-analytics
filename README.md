@@ -1,5 +1,7 @@
 # Excel Sales Analytics Dashboard
 
+![Excel Sales Dashboard showing sales KPIs, regional and category performance, and annual sales trends](dashboard-preview.png)
+
 An interactive Excel dashboard for exploring sales growth, regional performance, and profit margins from 2014 through 2017.
 
 ## Workflow
